@@ -1,7 +1,7 @@
 # Existing tools
 * Comparable projects
   * Arcan cat9, shell for [[Arcan]]
-* murex
+* [[Murex]]
 * powershell
 * extra term
 * [hisham.hm/userland/](http://hisham.hm/userland/)
