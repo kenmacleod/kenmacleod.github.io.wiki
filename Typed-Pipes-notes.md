@@ -1,10 +1,12 @@
 # Existing tools
+* Comparable projects
+  * Arcan cat9, shell for [[Arcan]]
+  * [[Relational pipes]]
 * Termkit
 * murex
 * powershell
 * extra term
 * [hisham.hm/userland/](http://hisham.hm/userland/)
-* arcan
 * [[Nushell]]
 * JC
 * Need a literature review.
