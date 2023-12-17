@@ -5,7 +5,7 @@
 * extra term
 * [hisham.hm/userland/](http://hisham.hm/userland/)
 * arcan
-* nushell
+* [[Nushell]]
 * JC
 * Need a literature review.
 
