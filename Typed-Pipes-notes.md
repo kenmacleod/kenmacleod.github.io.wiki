@@ -7,11 +7,12 @@
 * [hisham.hm/userland/](http://hisham.hm/userland/)
 * [[Nushell]]
 * JC
+  * Parses output of standard tools and converts to JSON.
 * [[Termkit]]
+* Need a literature review.
 ## Limited
 * [[Relational pipes]]
-** Defines one pipe format.
-* Need a literature review.
+  * Defines one pipe format.
 
 # Typed Pipes Interoperability Standard
 * Environment vars establishing support
