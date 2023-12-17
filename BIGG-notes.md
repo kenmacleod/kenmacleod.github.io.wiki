@@ -4,12 +4,12 @@
 * Helios os
 * Hare language
 
-# What we'd add:
+# Options
 * Haroutines
   * refactor stdlib to match
 * unit tests
 * objects to rc
 * pervasive multitasking
-* [Typed pipes notes]
+* [[Typed pipes notes]]
   * refactor core utilities
 * applescript
