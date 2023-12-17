@@ -1,14 +1,16 @@
 # Existing tools
 * Comparable projects
   * Arcan cat9, shell for [[Arcan]]
-* [[Relational pipes]]
-* Termkit
 * murex
 * powershell
 * extra term
 * [hisham.hm/userland/](http://hisham.hm/userland/)
 * [[Nushell]]
 * JC
+* [[Termkit]]
+## Limited
+* [[Relational pipes]]
+** Defines one pipe format.
 * Need a literature review.
 
 # Typed Pipes Interoperability Standard
